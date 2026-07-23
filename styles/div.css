@@ -1,0 +1,23 @@
+.container{
+    display: grid;
+    grid-template-areas:"header header" 
+    "main main";
+    grid-template-columns: 5fr 4fr 5fr ;
+    background-color: lightgoldenrodyellow;
+    grid-row: auto;
+    background-color: lightgoldenrodyellow ;
+    
+    
+    
+}
+
+.container div.main{
+    background-color: lightgoldenrodyellow;
+    padding: 40px;
+    border: 20px solid peachpuff;
+    gap: 20px;
+}
+body{
+    background-color: #eee;
+    grid-template-columns: (6, 1fr);
+}
